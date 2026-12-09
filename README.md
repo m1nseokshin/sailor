@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/hero.png" alt="SAILOR — 별로 길을 찾다" width="100%" />
+  <img src="docs/hero.png" alt="SAILOR — Find your way by the stars" width="100%" />
 </p>
 
-# SAILOR — 별로 길을 찾다
+# SAILOR — Find your way by the stars
 
 **손으로 항해하며 배우는 체험형 천문 교육 플랫폼.**
 
