@@ -1,10 +1,8 @@
-<p align="center">
-  <img src="docs/hero.png" alt="SAILOR — Find your way by the stars" width="100%" />
-</p>
+# SAILOR
 
-# SAILOR — Find your way by the stars
+SAILOR는 별을 재서 위치를 얻던 항해사의 천측 항법을 거꾸로 돌려, 관측 위치와 시각으로 지금 그 자리의 실제 하늘(별 8,874개·별자리 88개·은하수·행성)을 계산해 그리고, 카메라 앞 손동작으로 항해하며 배우는 체험형 천문 교육 웹 플랫폼입니다.
 
-**손으로 항해하며 배우는 체험형 천문 교육 플랫폼.**
+![SAILOR — Find your way by the stars](docs/hero.png)
 
 옛날 항해사들은 육분의로 별의 높이를 재서 자기 위치를 알아냈습니다. 북극성의 고도가 곧
 위도였습니다. SAILOR는 **그 계산을 거꾸로 뒤집었습니다** — 어디 계신지 알려주시면,
@@ -14,6 +12,8 @@
 육분의 대신 카메라 앞의 손을 씁니다. 손바닥을 펴고 움직이면 하늘이 손을 따라오고, 엄지와 검지를
 벌리면 다가가고, 주먹을 쥐었다 펴면 조준선 안의 별이 열립니다. 카메라가 없으면 드래그와 휠로
 똑같이 둘러볼 수 있습니다.
+
+**▶ 바로 해 보기: https://m1nseokshin.github.io/sailor/explore/**
 
 | 경로 | 하는 일 |
 |---|---|
